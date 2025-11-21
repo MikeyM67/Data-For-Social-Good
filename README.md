@@ -33,9 +33,9 @@ Dataset: https://nflsavant.com/about.php
 
 ## UML Diagram 
 
-Put an image of your UML Diagram here. Upload the image of your UML Diagram to your repository, then use the Markdown syntax to insert your image here. Make sure your image file name is one work, otherwise it might not properly get displayed on this README. 
 
-![UML Diagram for my projectt]Screenshot 2025-11-20 1.35.19 PM.png>)
+
+![UML Diagram](UML.png)
 
 ## Description 
 
